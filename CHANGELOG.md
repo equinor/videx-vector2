@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.65](https://github.com/equinor/videx-vector2/compare/v1.0.64...v1.0.65) (2026-12-07)
+
+
+### Bug Fixes
+
+* **npm:** bump terser from 5.36.0 to 5.51.4 ([#148](https://github.com/equinor/videx-vector2/issues/148)) ([3f8dba9](https://github.com/equinor/videx-vector2/commit/3f8dba93c5967e5673dc01277479e21a98f8d139))
+
 ## [1.0.64](https://github.com/equinor/videx-vector2/compare/v1.0.63...v1.0.64) (2026-10-27)
 
 
