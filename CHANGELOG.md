@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.66](https://github.com/equinor/videx-vector2/compare/v1.0.65...v1.0.66) (2026-12-17)
+
+
+### Bug Fixes
+
+* **npm:** bump vite from 8.3.5 to 8.4.4 ([#153](https://github.com/equinor/videx-vector2/issues/153)) ([b326b3f](https://github.com/equinor/videx-vector2/commit/b326b3f1bb662110519e5465341ee51c5ba81173))
+
 ## [1.0.65](https://github.com/equinor/videx-vector2/compare/v1.0.64...v1.0.65) (2026-12-07)
 
 
